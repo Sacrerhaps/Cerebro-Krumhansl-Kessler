@@ -1,6 +1,6 @@
 # Cerebro Krumhansl-Kessler
 
-[![ci](https://github.com/Sacrerhaps/cerebro-krumhansl-kessler/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/cerebro-krumhansl-kessler/actions/workflows/ci.yml)
+[![ci](https://github.com/Sacrerhaps/Cerebro-Krumhansl-Kessler/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/Cerebro-Krumhansl-Kessler/actions/workflows/ci.yml)
 
 A small viewer for key evidence. It takes a sequence of chroma vectors, scores each one against 24 key profiles, and shows the result on a torus: a 3D surface lit by the 24 scores, an unrolled 2D map of the same surface, a plot of the raw scores, and a point that moves over the surface as the music plays.
 
