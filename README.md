@@ -4,6 +4,8 @@
 
 A small viewer for key evidence. It takes a sequence of chroma vectors, scores each one against 24 key profiles, and shows the result on a torus: a 3D surface lit by the 24 scores, an unrolled 2D map of the same surface, a plot of the raw scores, and a point that moves over the surface as the music plays.
 
+![Key evidence torus with the moving point, the unrolled map and the score plot](docs/images/torus.png)
+
 ## Why it exists
 
 A key estimate is usually one label. The scores behind it hold more: how close the runner-up is, whether the evidence sits on one key or is spread over several, and how it moves when the music modulates. This viewer keeps all 24 numbers visible. It comes from Cerebro, a project built on the rule that an instrument should show what it measured and show when the measurement is weak.
